@@ -1,0 +1,9 @@
+PACOTE DE TESTE — INTEGRAÇÃO VISUAL V7
+
+Conteúdo:
+- index.html: cópia do arquivo enviado, com apenas a imagem-base incorporada trocada por arquivo externo.
+- modelo-checklist-v7.png: modelo visual V7 aprovado, ajustado ao quadro de coordenadas 1088x1445 sem deformar a proporção.
+
+Nenhuma alteração foi feita no GitHub.
+O backup estável não foi modificado.
+Teste primeiro em cópia local/branch de teste antes de publicar.
